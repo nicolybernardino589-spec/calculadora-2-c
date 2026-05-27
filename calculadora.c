@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include "function_divisao.h"
+
+int main()
+{
+    int a, b;
+
+    printf("Digite o primeiro numero: ");
+    scanf("%d", &a);
+
+    printf("Digite o segundo numero: ");
+    scanf("%d", &b);
+
+    printf("\nResultado:\n");
+    printf("Soma: %d\n", a + b);
+    printf("Subtracao: %d\n", a - b);
+    printf("Divisao: %d\n", dividir(a,b));
+
+    return 0;
+}
